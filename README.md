@@ -1,4 +1,4 @@
-# airstorm
+# Airstorm
 
 [![PyPI version](https://badge.fury.io/py/airstorm.svg)](https://badge.fury.io/py/airstorm)
 [![Documentation Status](https://readthedocs.org/projects/airstorm/badge/?version=latest)](https://airstorm.readthedocs.io/en/latest)
@@ -6,14 +6,14 @@
 
 Airstorm is a dynamic Python ORM for [Airtable](https://airtable.com). It allows you to easily interact with any base using Python with minimal setup.
 
-## Main Features
+## Main features
 
 -   Object-oriented interface.
 -   Dynamic generation of data models from schema.
 -   Automatic foreign-key resolution.
 -   Caching layer to avoid abusing the Airtable API.
 
-## Installation
+## Install
 
 ```bash
 pip install airstorm
@@ -30,7 +30,7 @@ for fruit in smoothy.fruits:  # Get linked record in a breeze.
 print(smoothy.fruits.names) # Access to mutliple record field data at once.
 ```
 
-## Getting the Schema
+## Getting the schema
 
 Unfortunatly currently this part of the process is not ideal.
 Because Airtable does not provide access to the schema via their API, you'll have to "download" the schema manually via a web browser of choice.
