@@ -1,0 +1,4 @@
+# Catapult only publishes the GitHub release, with the notes every release carries.
+[app]
+name = "airstorm"
+slug = "airstorm"
